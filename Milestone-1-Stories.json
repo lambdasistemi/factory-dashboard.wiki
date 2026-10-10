@@ -1,0 +1,220 @@
+{
+  "schema": "milestone-stories/v1",
+  "title": "Milestone 1: Read-only factory graph",
+  "milestoneUrl": "https://github.com/lambdasistemi/factory-dashboard/milestone/1",
+  "wikiUrl": "https://github.com/lambdasistemi/factory-dashboard/wiki/Milestone-1",
+  "updatedAt": "2026-10-10T08:20:33.594Z",
+  "operationalState": "running",
+  "summary": "The graph comes first. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Implementation is currently repairing the synthetic graph; real source integration and release acceptance remain ahead.",
+  "groups": [
+    {
+      "id": "observation",
+      "title": "Graph and attention"
+    },
+    {
+      "id": "sources",
+      "title": "Private inputs"
+    },
+    {
+      "id": "assurance",
+      "title": "Release assurance"
+    }
+  ],
+  "stories": [
+    {
+      "id": "explore-graph",
+      "group": "observation",
+      "title": "Explore the complete factory graph",
+      "persona": "a factory operator",
+      "want": "to navigate and inspect work and role relationships without losing the global view",
+      "benefit": "I can understand the recorded factory state",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#4",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/4"
+          },
+          {
+            "label": "#10",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/10"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "in-progress",
+      "summary": "Local synthetic candidate passes required checks, but review found connection geometry, legend and click-target defects. Repair is in progress; PR #14 remains draft and its published head is the planning baseline.",
+      "acceptance": "Reviewed accessible graph with honest missing/stale states, passing local and hosted checks and a working preview.",
+      "next": "Repair, re-audit and publish PR #14.",
+      "dependencies": [],
+      "evidence": [
+        {
+          "label": "Draft PR #14",
+          "url": "https://github.com/lambdasistemi/factory-dashboard/pull/14"
+        }
+      ]
+    },
+    {
+      "id": "private-configuration",
+      "group": "sources",
+      "title": "Configure a private installation",
+      "persona": "a factory operator",
+      "want": "to choose permitted repositories and local files with private credentials",
+      "benefit": "I can keep installation details and secrets out of public and browser data",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#5",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/5"
+          },
+          {
+            "label": "#12",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/12"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "planned",
+      "summary": "Configuration contract is documented; runtime configuration is not implemented.",
+      "acceptance": "Invalid or unsafe configuration refuses source activation with redacted diagnostics; no arbitrary discovery or external services.",
+      "next": "Implement configuration after graph acceptance.",
+      "dependencies": [
+        "explore-graph"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "github-records",
+      "group": "sources",
+      "title": "Observe GitHub work",
+      "persona": "a factory operator",
+      "want": "to read configured GitHub work into the graph",
+      "benefit": "I can see milestones, issues and pull requests in context",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#6",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/6"
+          },
+          {
+            "label": "#11",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/11"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "planned",
+      "summary": "GitHub source adapter is not implemented.",
+      "acceptance": "Read-only configured access, provenance, freshness and honest unavailable states.",
+      "next": "Implement the GitHub reader.",
+      "dependencies": [
+        "private-configuration"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "local-records",
+      "group": "sources",
+      "title": "Observe local communication records",
+      "persona": "a factory operator",
+      "want": "to read configured communication and status files through a public protocol",
+      "benefit": "I can understand role obligations while worker implementations remain private",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#7",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/7"
+          },
+          {
+            "label": "#11",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/11"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "planned",
+      "summary": "Public protocol direction is documented; local reader is not implemented.",
+      "acceptance": "Strict decoding, explicit unsupported records and no local source writes.",
+      "next": "Implement the configured local reader.",
+      "dependencies": [
+        "github-records"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "attention-prompts",
+      "group": "observation",
+      "title": "Copy evidence-backed repair prompts",
+      "persona": "a factory operator",
+      "want": "to find broken expectations and copy a prompt for a responsible role",
+      "benefit": "I can resolve problems on the machine without diagnosing every graph detail",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#8",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/8"
+          },
+          {
+            "label": "#10",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/10"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "planned",
+      "summary": "Invariant candidates A-N and prompt contracts are merged. Runtime detection and prompt generation are not implemented.",
+      "acceptance": "Facts, unknowns, exceptions, evidence, authority-aware routing and shared-cause grouping tested through actual input boundaries.",
+      "next": "Implement graph-derived findings and manual prompts.",
+      "dependencies": [
+        "local-records"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "release-evidence",
+      "group": "assurance",
+      "title": "Review privacy before release",
+      "persona": "a factory operator",
+      "want": "to review the configured installation and its privacy evidence before release",
+      "benefit": "I can run a trustworthy read-only dashboard",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "#9",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/9"
+          },
+          {
+            "label": "#12",
+            "url": "https://github.com/lambdasistemi/factory-dashboard/issues/12"
+          }
+        ],
+        "note": "Child delivery ticket and parent epic; scope is the named capability."
+      },
+      "owner": "Project owner",
+      "state": "planned",
+      "summary": "No product release exists. Initial configuration review by the operator is still required.",
+      "acceptance": "End-to-end observation and privacy evidence accepted, actual configuration reviewed and release explicitly authorized.",
+      "next": "Collect release evidence after the observation features.",
+      "dependencies": [
+        "attention-prompts"
+      ],
+      "evidence": []
+    }
+  ]
+}

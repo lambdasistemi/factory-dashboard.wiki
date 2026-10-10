@@ -1,19 +1,17 @@
 # Factory Dashboard
 
-This wiki records product context and project progress for an operator-facing view of factory work.
+A graph-first control room for observing factory work. Select work, roles and connections to inspect their recorded context while keeping the global view.
 
-## Product record
+## Current delivery
 
-The [product record](https://lambdasistemi.github.io/factory-dashboard/) describes the current intent and open choices. The site will be available after the documentation workflow first deploys from `main`.
+[Milestone 1 stories and dependency map](Milestone-1) records current evidence, remaining acceptance and next steps. The first milestone reads configured GitHub and local communication/status files, derives attention and generates copyable problem prompts for manual delivery.
 
-Operators need to know where they are needed, what moved forward, and why it is happening. The proposed opening view groups decisions needing a response, items needing attention, and changes since the operator's last visit. Investigation follows work through a tree into a detail pane.
+## Roadmap
 
-Every meaningful dashboard item must offer direct contextual communication with a worker who can answer. Prototype conversations are simulations; live messaging and command execution are not authorized.
+- [Milestone 1: Read-only factory graph](https://github.com/lambdasistemi/factory-dashboard/milestone/1).
+- [Milestone 2: Communicate back through the graph](https://github.com/lambdasistemi/factory-dashboard/milestone/2), after solid observation is released.
+- [Milestone 3: Operate the factory](https://github.com/lambdasistemi/factory-dashboard/milestone/3): select teams, communicate with responsible roles and request authorized work. This is a long-term direction, not current functionality.
 
-## Project log
+## Project record
 
-See the [October 2026 logbook](Logbook-October-2026).
-
-## Repository
-
-[GitHub repository](https://github.com/lambdasistemi/factory-dashboard)
+[Public documentation](https://lambdasistemi.github.io/factory-dashboard/), [repository](https://github.com/lambdasistemi/factory-dashboard) and [October 2026 logbook](Logbook-October-2026). PureScript, reproducible quality checks and text/diagram documentation are governing choices. Public roles and communication contracts are exposed; installation bindings and worker implementations stay private.
