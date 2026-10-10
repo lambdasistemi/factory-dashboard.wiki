@@ -1,8 +1,8 @@
 # Milestone 1: Read-only factory graph
 
-Last reconciled: **2026-10-10T10:22:19.781Z**. Team: **RUNNING**. [Milestone](https://github.com/lambdasistemi/factory-dashboard/milestone/1).
+Last reconciled: **2026-10-10T10:36:20.751Z**. Team: **RUNNING**. [Milestone](https://github.com/lambdasistemi/factory-dashboard/milestone/1).
 
-The first synthetic graph is available as a public PR preview. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Real source integration and release acceptance remain ahead.
+The first synthetic graph is published and ready for review in PR #14, with independent review and hosted checks complete. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Real source integration and release acceptance remain ahead.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -21,7 +21,7 @@ gantt
     tickInterval 1day
     todayMarker off
     section Graph and attention
-    Explore the complete factory graph [in-progress] :active, explore-graph, 2025-01-01, 1d
+    Explore the complete factory graph [ready] :explore-graph, 2025-01-01, 1d
     Copy evidence-backed repair prompts [planned] :attention-prompts, 2025-01-05, 1d
     section Private inputs
     Configure a private installation [planned] :private-configuration, 2025-01-02, 1d
@@ -37,7 +37,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [Explore the complete factory graph](#explore-graph) | product | Ticketed — [#4](https://github.com/lambdasistemi/factory-dashboard/issues/4), [#10](https://github.com/lambdasistemi/factory-dashboard/issues/10) | in-progress | Project owner |
+| [Explore the complete factory graph](#explore-graph) | product | Ticketed — [#4](https://github.com/lambdasistemi/factory-dashboard/issues/4), [#10](https://github.com/lambdasistemi/factory-dashboard/issues/10) | ready | Project owner |
 | [Copy evidence-backed repair prompts](#attention-prompts) | product | Ticketed — [#8](https://github.com/lambdasistemi/factory-dashboard/issues/8), [#10](https://github.com/lambdasistemi/factory-dashboard/issues/10) | planned | Project owner |
 
 <a id="explore-graph"></a>
@@ -48,15 +48,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Child delivery ticket and parent epic; scope is the named capability. [#4](https://github.com/lambdasistemi/factory-dashboard/issues/4), [#10](https://github.com/lambdasistemi/factory-dashboard/issues/10).
 
-**Now — in-progress:** The reviewed synthetic graph is published in PR #14. Hosted graph checks and public node/communication selection passed. A clean-machine development-shell dependency cache issue blocks final delivery; PR remains draft.
+**Now — ready:** Published synthetic graph with hierarchy, roles, recorded communications, contextual inspection and explicit missing/stale states. Independent review, hosted checks and public preview verification passed. PR #14 is ready for review; not merged or released.
 
 **Acceptance:** Reviewed accessible graph with honest missing/stale states, passing local and hosted checks and a working preview.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Fix and verify the clean-machine shell setup, then make PR #14 ready for review.
+**Next:** Review and merge PR #14, then commission private configuration.
 
-**Evidence:** [Draft PR #14](https://github.com/lambdasistemi/factory-dashboard/pull/14), [Synthetic graph preview](https://preview.dev.plutimus.com/lambdasistemi/factory-dashboard/pr-14/app/)
+**Evidence:** [Ready PR #14](https://github.com/lambdasistemi/factory-dashboard/pull/14), [Synthetic graph preview](https://preview.dev.plutimus.com/lambdasistemi/factory-dashboard/pr-14/app/), [Passing hosted checks](https://github.com/lambdasistemi/factory-dashboard/actions/runs/38045356453)
 
 <a id="attention-prompts"></a>
 
@@ -166,6 +166,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `e1538c76de6649ae275ac14b99c540e31a1c4df2744291d98fd8b4a9bb48954d`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a31e7a63bf4d9b3a18e4f7df2d883c326607f962a8cad8173ba9bf437dca010d`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

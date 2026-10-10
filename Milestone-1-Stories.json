@@ -3,9 +3,9 @@
   "title": "Milestone 1: Read-only factory graph",
   "milestoneUrl": "https://github.com/lambdasistemi/factory-dashboard/milestone/1",
   "wikiUrl": "https://github.com/lambdasistemi/factory-dashboard/wiki/Milestone-1",
-  "updatedAt": "2026-10-10T10:22:19.781Z",
+  "updatedAt": "2026-10-10T10:36:20.751Z",
   "operationalState": "running",
-  "summary": "The first synthetic graph is available as a public PR preview. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Real source integration and release acceptance remain ahead.",
+  "summary": "The first synthetic graph is published and ready for review in PR #14, with independent review and hosted checks complete. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Real source integration and release acceptance remain ahead.",
   "groups": [
     {
       "id": "observation",
@@ -44,19 +44,23 @@
         "note": "Child delivery ticket and parent epic; scope is the named capability."
       },
       "owner": "Project owner",
-      "state": "in-progress",
-      "summary": "The reviewed synthetic graph is published in PR #14. Hosted graph checks and public node/communication selection passed. A clean-machine development-shell dependency cache issue blocks final delivery; PR remains draft.",
+      "state": "ready",
+      "summary": "Published synthetic graph with hierarchy, roles, recorded communications, contextual inspection and explicit missing/stale states. Independent review, hosted checks and public preview verification passed. PR #14 is ready for review; not merged or released.",
       "acceptance": "Reviewed accessible graph with honest missing/stale states, passing local and hosted checks and a working preview.",
-      "next": "Fix and verify the clean-machine shell setup, then make PR #14 ready for review.",
+      "next": "Review and merge PR #14, then commission private configuration.",
       "dependencies": [],
       "evidence": [
         {
-          "label": "Draft PR #14",
+          "label": "Ready PR #14",
           "url": "https://github.com/lambdasistemi/factory-dashboard/pull/14"
         },
         {
           "label": "Synthetic graph preview",
           "url": "https://preview.dev.plutimus.com/lambdasistemi/factory-dashboard/pr-14/app/"
+        },
+        {
+          "label": "Passing hosted checks",
+          "url": "https://github.com/lambdasistemi/factory-dashboard/actions/runs/38045356453"
         }
       ]
     },
