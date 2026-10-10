@@ -3,9 +3,9 @@
   "title": "Milestone 1: Read-only factory graph",
   "milestoneUrl": "https://github.com/lambdasistemi/factory-dashboard/milestone/1",
   "wikiUrl": "https://github.com/lambdasistemi/factory-dashboard/wiki/Milestone-1",
-  "updatedAt": "2026-10-10T08:20:33.594Z",
+  "updatedAt": "2026-10-10T10:22:19.781Z",
   "operationalState": "running",
-  "summary": "The graph comes first. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Implementation is currently repairing the synthetic graph; real source integration and release acceptance remain ahead.",
+  "summary": "The first synthetic graph is available as a public PR preview. The first release will observe configured GitHub and local records, derive attention and produce prompts for manual delivery. Real source integration and release acceptance remain ahead.",
   "groups": [
     {
       "id": "observation",
@@ -45,14 +45,18 @@
       },
       "owner": "Project owner",
       "state": "in-progress",
-      "summary": "Local synthetic candidate passes required checks, but review found connection geometry, legend and click-target defects. Repair is in progress; PR #14 remains draft and its published head is the planning baseline.",
+      "summary": "The reviewed synthetic graph is published in PR #14. Hosted graph checks and public node/communication selection passed. A clean-machine development-shell dependency cache issue blocks final delivery; PR remains draft.",
       "acceptance": "Reviewed accessible graph with honest missing/stale states, passing local and hosted checks and a working preview.",
-      "next": "Repair, re-audit and publish PR #14.",
+      "next": "Fix and verify the clean-machine shell setup, then make PR #14 ready for review.",
       "dependencies": [],
       "evidence": [
         {
           "label": "Draft PR #14",
           "url": "https://github.com/lambdasistemi/factory-dashboard/pull/14"
+        },
+        {
+          "label": "Synthetic graph preview",
+          "url": "https://preview.dev.plutimus.com/lambdasistemi/factory-dashboard/pr-14/app/"
         }
       ]
     },
