@@ -7,3 +7,5 @@
 **Logbook**
 
 - [October 2026](Logbook-October-2026)
+
+- [Graph layout review](Graph-Layout-Review)

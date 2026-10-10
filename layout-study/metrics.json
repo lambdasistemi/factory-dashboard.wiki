@@ -1,0 +1,9 @@
+{
+  "engine": "elkjs@0.12.0",
+  "nodes": 11,
+  "edges": 12,
+  "width": 1404,
+  "height": 543.3333333333333,
+  "nodeBoxOverlaps": [],
+  "edgeSegmentsThroughUnrelatedNodeInteriors": []
+}
