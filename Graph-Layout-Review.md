@@ -16,7 +16,7 @@ The implementation bounds title lines within fixed 244×126 cards rather than me
 
 General scale/performance, arbitrary live updates and cross-browser acceptance remain unestablished. This revision has no new independent audit and awaits operator visual acceptance.
 
-These screenshots come from the implemented application running locally at the revision above, desktop 1440×1000 and fresh mobile 390×844. They are browser captures, not design illustrations. The hosted preview updates after the PR build finishes.
+These screenshots come from the implemented application running locally at the revision above, desktop 1440×1000 and fresh mobile 390×844. They are browser captures, not design illustrations. The hosted build has passed all seven checks at this revision, and the public app was verified on 2026-10-12: ELK routes and record selection work. If a previously opened tab shows the older layout, reload with the browser cache bypassed.
 
 ![Implemented application on desktop](https://raw.githubusercontent.com/wiki/lambdasistemi/factory-dashboard/images/graph-layout-implemented-desktop.png)
 
