@@ -2,7 +2,7 @@
 
 Last reconciled: **2026-10-10T18:55:12.191Z**. Team: **RUNNING**. [Milestone](https://github.com/lambdasistemi/factory-dashboard/milestone/1).
 
-The synthetic graph is published, but operator review reopened visual acceptance. ELK Layered with orthogonal routing is selected for revision; the before/after study is available. Real input integration, attention and release acceptance remain ahead.
+The synthetic graph is published, but operator review reopened visual acceptance. ELK Layered with orthogonal routing is now integrated in PR #14; actual application screenshots are available. Real input integration, attention and release acceptance remain ahead.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -48,7 +48,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Child delivery ticket and parent epic; scope is the named capability. [#4](https://github.com/lambdasistemi/factory-dashboard/issues/4), [#10](https://github.com/lambdasistemi/factory-dashboard/issues/10).
 
-**Now — review:** Functional and hosted checks passed, but operator review found unclear graph semantics and poor layout. PR #14 is draft again. Desktop/mobile snapshots and an actual ELK study document the revision.
+**Now — review:** Functional and hosted checks passed, but operator review found unclear graph semantics and poor layout. PR #14 is draft again. The ELK integration at b1b9b83 has passed local checks; actual desktop/mobile screenshots document the implementation. Hosted checks and renewed operator visual acceptance are tracked on the PR.
 
 **Acceptance:** Reviewed accessible graph with honest missing/stale states, passing local and hosted checks and a working preview.
 

@@ -2,11 +2,27 @@
 
 As a factory operator, I need to recognise work, roles and recorded relationships at a glance, so I can understand the global factory view before inspecting a particular problem.
 
-**Decision: use ELK Layered (Sugiyama family) with orthogonal edge routing.** Keep PureScript for the graph model and interaction state; use a small, typed adapter to a pinned, locally bundled elkjs engine for geometry. This page is a design study, not a claim that the application has been updated.
+**Decision: use ELK Layered (Sugiyama family) with orthogonal edge routing.** Keep PureScript for the graph model and interaction state; use a small, typed adapter to a pinned, locally bundled elkjs engine for geometry. The original study is retained below; the application integration is now implemented in PR #14.
 
-The operator rejected the current layout after reviewing PR #14. Functional checks passed, but those checks did not establish visual usability. PR #14 is draft again; visual acceptance of ticket #4 is reopened. The existing preview still shows the original layout.
+The operator rejected the original layout after reviewing PR #14. Functional checks did not establish visual usability. PR #14 remains draft for renewed operator review.
 
-## What the screenshots show
+## Implemented application — 2026-10-12
+
+[Open the actual interactive app](https://preview.dev.plutimus.com/lambdasistemi/factory-dashboard/pr-14/app/) · [PR #14](https://github.com/lambdasistemi/factory-dashboard/pull/14), commit `b1b9b83cfe206127d435b810716a5256e716d35d`. This is the Halogen application with ELK integrated, using the synthetic installation. It is not live factory data.
+
+ELK Layered places the cards and routes orthogonal connections. Cards explicitly label work kinds and role responsibilities; the relationship inspector explains what each edge records. Mobile uses readable card size, one-finger pan and a record picker that centres a selected card. Collapsing preserves geometry and viewport. Full titles remain accessible in tooltips and context.
+
+The implementation bounds title lines within fixed 244×126 cards rather than measuring arbitrary text or supplying explicit ports. Engine geometry is validated; superseded scenario results are ignored. ELK is pinned and bundled with no CDN or browser worker. Local checks passed: 65 domain cases, 20 browser journeys, three offline-boundary cases and the development-shell check. Sandbox browser tests now supply pinned fonts.
+
+General scale/performance, arbitrary live updates and cross-browser acceptance remain unestablished. This revision has no new independent audit and awaits operator visual acceptance.
+
+These screenshots come from the implemented application running locally at the revision above, desktop 1440×1000 and fresh mobile 390×844. They are browser captures, not design illustrations. The hosted preview updates after the PR build finishes.
+
+![Implemented application on desktop](https://raw.githubusercontent.com/wiki/lambdasistemi/factory-dashboard/images/graph-layout-implemented-desktop.png)
+
+[Implemented application on mobile](https://raw.githubusercontent.com/wiki/lambdasistemi/factory-dashboard/images/graph-layout-implemented-mobile.png)
+
+## Original application screenshots (before integration)
 
 Captured from the public PR #14 application at commit `9b868c8b08e882eb5cfa7f991abeb10ee84c5d44`, 2026-10-10. Desktop viewport 1440×900; fresh mobile load at 390×844.
 
@@ -18,7 +34,7 @@ Captured from the public PR #14 application at commit `9b868c8b08e882eb5cfa7f991
 - Curves and line styles provide too little direction and meaning. The large empty inspector consumes space before anything is selected.
 - On a fresh mobile load, fitting everything makes text impractically small while controls and the legend occupy a large share of the graph area. Resizing from desktop also leaves the graph partly off-screen.
 
-The implementation confirms the cause: `Factory.Layout` uses fixed 150×44 boxes, containment-depth rows, and 220-pixel horizontal slots. It does not use a crossing-minimisation or obstacle-routing algorithm. Label extents do not determine layout geometry.
+The original implementation confirmed the cause: `Factory.Layout` uses fixed 150×44 boxes, containment-depth rows, and 220-pixel horizontal slots. It does not use a crossing-minimisation or obstacle-routing algorithm. Label extents do not determine layout geometry.
 
 [Fresh mobile screenshot](https://raw.githubusercontent.com/wiki/lambdasistemi/factory-dashboard/images/graph-layout-before-mobile.png)
 
@@ -76,4 +92,4 @@ Primary references: [ELK Layered](https://eclipse.dev/elk/reference/algorithms/o
 - Capture representative desktop and fresh mobile views and assess readable text, usable controls and an unobscured graph. Automated interaction passing alone is insufficient.
 - Re-run existing domain, keyboard, pointer-hit, safe-text and offline-boundary checks against the integrated implementation. Do not substitute this study for product tests.
 
-Reproducible layout input, pinned package lock and geometry generator are retained in the wiki repository under `layout-study/`. Run `npm ci --ignore-scripts --no-audit --no-fund` there, then `node generate-layout.cjs`. The generator emits both RIGHT and DOWN layouts; rendering style and screenshots are design evidence. Production integration and its new acceptance evidence remain outstanding.
+Reproducible layout input, pinned package lock and geometry generator are retained in the wiki repository under `layout-study/`. Run `npm ci --ignore-scripts --no-audit --no-fund` there, then `node generate-layout.cjs`. The generator emits both RIGHT and DOWN layouts; rendering style and screenshots are design evidence. The study files remain historical design evidence; the integrated application and its scope are described above.
